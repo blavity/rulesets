@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rulesets
+  description: "Streamline Code Reviews with Rulesets | Move Fast, Break Nothing"
+  annotations:
+    github.com/project-slug: blavity/rulesets
+spec:
+  type: service
+  lifecycle: production
+  owner: engineering
